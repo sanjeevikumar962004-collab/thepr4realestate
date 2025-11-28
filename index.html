@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spaciaz | Modern Architecture & Construction</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-inner"></div>
+                </div>
+                <span>Stackly Realestate</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav">
+                <a href="./index.html" class="active">Home</a>
+                <a href="./project.html">Projects</a>
+                <a href="./services.html">Services</a>
+<a href="./about.html">About</a>
+<a href="./Dashboard.html">Dashboard</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+
+            <!-- Right Side Actions -->
+            <div class="header-actions">
+               
+                <button class="btn"><a href="./login.html">login</a></button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="mobile-menu">
+            <nav>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./services.html">Services</a>
+                <a href="./project.html">Projects</a>
+                <a href="./contact.html">Contact</a>
+                <button class="btn" style="width: 100%;"><a href="./login.html"></a>Login</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" alt="Modern Building">
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Where Luxury  <br> Meets Legacy.</h1>
+            <p class="hero-subtitle fade-in-up">
+               "Timeless architecture. Heritage materials. A home built to stand the test of time and serve as the foundation for your family's legacy."
+            </p>
+            
+            <a href="#projects" class="scroll-down">
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+    </section>
+
+        <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            
+            <div class="filter-bar fade-in-up">
+                <div class="filter-grid">
+                    <div class="select-wrapper">
+                        <select>
+                            <option>Project Status</option>
+                            <option>Completed</option>
+                            <option>Under Construction</option>
+                        </select>
+                    </div>
+                    <div class="select-wrapper">
+                        <select>
+                            <option>Project Type</option>
+                            <option>Residential</option>
+                            <option>Commercial</option>
+                        </select>
+                    </div>
+                    <div class="select-wrapper">
+                        <select>
+                            <option>Project Location</option>
+                            <option>New York</option>
+                            <option>Florida</option>
+                        </select>
+                    </div>
+                    <div class="select-wrapper">
+                        <select>
+                            <option>Project Budget</option>
+                            <option>$1M - $5M</option>
+                            <option>$5M+</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="search-btn"><a href="./project.html">Search</a></button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=2070&auto=format&fit=crop" alt="Mixed-Use">
+                    <span class="project-badge">Completed</span>
+                    <div class="project-overlay">
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> New York, NY</div>
+                        <h3 class="project-title">Mixed-Use<br>Development</h3>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Greenview">
+                    <span class="project-badge" style="background: #fff;">Under Construction</span>
+                    <div class="project-overlay">
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Hollywood, Florida</div>
+                        <h3 class="project-title">Greenview<br>Apartments</h3>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop" alt="Office Tower">
+                    <span class="project-badge">Completed</span>
+                    <div class="project-overlay">
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Spotswood, NJ</div>
+                        <h3 class="project-title">Premier Office<br>Tower</h3>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop" alt="Luxury Villa">
+                    <span class="project-badge">Completed</span>
+                    <div class="project-overlay">
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Beverly Hills, CA</div>
+                        <h3 class="project-title">The Hillside<br>Residence</h3>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1935&auto=format&fit=crop" alt="Urban Living">
+                    <span class="project-badge" style="background: #fff;">Under Construction</span>
+                    <div class="project-overlay">
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Austin, TX</div>
+                        <h3 class="project-title">Tech Hub<br>Residences</h3>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop" alt="Eco Home">
+                    <span class="project-badge">Completed</span>
+                    <div class="project-overlay">
+                        <div class="project-location"><i class="fa-solid fa-location-dot"></i> Portland, OR</div>
+                        <h3 class="project-title">Sustainable<br>Living Complex</h3>
+                    </div>
+                </div>
+              
+            </div>
+        </div>
+    </section>
+
+        <!-- AMENITIES SECTION -->
+    <section id="amenities" class="amenities-section">
+        <div class="amenities-bg-pattern"></div>
+        <div class="container amenities-content">
+            <h2 class="text-center fade-in-up">Features & amenities</h2>
+            <p class="text-center" style="max-width: 600px; margin: 0 auto; color: #999;">Explore our wide range of premium facilities designed to enhance your lifestyle and provide comfort.</p>
+            
+            <div class="amenities-grid">
+                
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3>24x7 Security</h3>
+                    <p>Advanced security systems and personnel to ensure your safety around the clock.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-video"></i></div>
+                    <h3>Surveillance System</h3>
+                    <p>Full HD CCTV surveillance in all common areas for complete peace of mind.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3>Fitness Center</h3>
+                    <p>State-of-the-art gym equipment for your daily workout and fitness routine.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-child-reaching"></i></div>
+                    <h3>Children's play area</h3>
+                    <p>Safe and engaging play zones designed specifically for children's recreation.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>24 hour maintenance</h3>
+                    <p>Dedicated maintenance team available 24/7 to resolve any technical issues.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-person-swimming"></i></div>
+                    <h3>Swimming Pool</h3>
+                    <p>Temperature controlled lap pools and relaxation pools for all seasons.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                    <h3>Firefighting System</h3>
+                    <p>Modern fire detection and suppression systems installed on every floor.</p>
+                </div>
+
+                <div class="amenity-card fade-in-up">
+                    <div class="amenity-icon-modern"><i class="fa-solid fa-tree"></i></div>
+                    <h3>Landscape Garden</h3>
+                    <p>Beautifully manicured gardens and walking paths for a serene environment.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-wrapper">
+                
+                <!-- Left: Image Collage -->
+                <div class="about-image-col fade-in-up">
+                    <div class="main-img-container">
+                        <img src="https://images.unsplash.com/photo-1664575602276-acd073f104c1?q=80&w=2070&auto=format&fit=crop" alt="Architects Working">
+                    </div>
+                    
+                    <div class="floating-badge">
+                        <div class="badge-score">4.9</div>
+                        <div class="avatar-group">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="User">
+                            <img src="https://i.pravatar.cc/100?img=47" alt="User">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="User">
+                        </div>
+                        <div style="color: #fbbf24; margin-bottom: 5px; font-size: 0.8rem;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p style="font-weight: 600; font-size: 0.9rem;">2k+ satisfied customers</p>
+                    </div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="about-text-col fade-in-up">
+                    <span class="badge">Our Commitment</span>
+                    <h2>What makes us <br> different</h2>
+                    <p>
+                        It's not just about creating something good; it's about designing, innovating, and collaborating to forge remarkable and unparalleled experiences.
+                    </p>
+
+                    <div class="feature-list">
+                        <!-- Item 1 -->
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fa-regular fa-thumbs-up"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Corporate Responsibility</h4>
+                                <p>Our goal is zero incidents and our lost time frequency rate is industry leading.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-users-viewfinder"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Experts with Team Spirit</h4>
+                                <p>Our multi-skilled team provides innovative, forward-thinking solutions.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Diversity, Equity & Inclusion</h4>
+                                <p>We work with both investors and developers to create landmarks that make an impact.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- TEAM SECTION -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="text-center fade-in-up">Global executive <br> leadership</h2>
+
+            <div class="team-grid">
+                
+                <div class="team-card fade-in-up">
+                    <button class="team-action-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop" alt="Dennis Daniels">
+                    <div class="team-info">
+                        <p class="team-role">Founder & CEO</p>
+                        <h3>Dennis Daniels</h3>
+                    </div>
+                </div>
+
+                <div class="team-card fade-in-up">
+                    <button class="team-action-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=1974&auto=format&fit=crop" alt="Johan Sanford">
+                    <div class="team-info">
+                        <p class="team-role">Executive Assistant</p>
+                        <h3>Johan Sanford</h3>
+                    </div>
+                </div>
+
+                 <div class="team-card fade-in-up">
+                    <button class="team-action-btn">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop" alt="Floyd Miles">
+                    <div class="team-info">
+                        <p class="team-role">Director of Architecture</p>
+                        <h3>Floyd Miles</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="contact-bg">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=2144&auto=format&fit=crop" alt="City Background">
+        </div>
+        
+        <div class="container">
+            <div class="contact-container fade-in-up">
+                
+                <div class="contact-header">
+                    <span class="badge">Quick Enquiry</span>
+                    <h2 style="font-size: 2.5rem;">
+                        Get specialist advice for residential, commercial or property
+                    </h2>
+                </div>
+
+                <form>
+                    <div class="form-grid">
+                        <input type="text" placeholder="Your Name*" class="form-input">
+                        <input type="email" placeholder="Email*" class="form-input">
+                    </div>
+                    
+                    <div class="form-grid">
+                        <input type="tel" placeholder="Phone Number *" class="form-input">
+                        <div class="select-wrapper">
+                             <select class="form-input" style="cursor: pointer;">
+                                <option>You inquiry about...</option>
+                                <option>Residential</option>
+                                <option>Commercial</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-footer">
+                        <div class="form-text">
+                            We're excited to connect with you!<br>
+                            Required fields are marked *
+                        </div>
+                        <button type="submit" class="btn" style="padding-left: 40px; padding-right: 40px;">
+                            Get A Call Back &nbsp; <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODERN FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Brand Widget -->
+                <div class="footer-brand">
+                    <a href="#" class="logo" style="color: #fff;">
+                        <div class="logo-icon">
+                            <div class="logo-inner"></div>
+                        </div>
+                        <span>Stackly Realestate</span>
+                    </a>
+                    <p>We are a top 25 builder and developer fully invested in our customers' success and improving the communities we serve. Building excellence since 1995.</p>
+                    
+                  <div class="footer-socials">
+    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-twitter"></i>
+    </a>
+
+    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+</div>
+                </div>
+
+                <!-- Services Widget -->
+                <div class="footer-widget">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="./rent.html">Rent </a></li>
+                        <li><a href="./sell.html">Sell </a></li>
+                        <li><a href="./project.html">Our  projects </a></li>
+                        
+                    </ul>
+                </div>
+
+                <!-- Company Widget -->
+                <div class="footer-widget">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                            <a href="./index.html" >Home</a>
+                <a href="./project.html">Projects</a>
+                <a href="./services.html">Services</a>
+<a href="./about.html"class="active">About</a>
+<a href="./Dashboard.html">Dashboard</a>
+                <a href="./contact.html">Contact</a>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Widget -->
+                <div class="footer-widget footer-newsletter">
+                    <h4>Subscribe</h4>
+                    <p style="color: #999; margin-bottom: 15px; font-size: 0.95rem;">Join our newsletter to stay updated on our latest projects and company news.</p>
+                    <form>
+                        <input type="email" placeholder="Enter your email">
+                        <button type="button" class="btn" style="width: 100%;">Subscribe Now</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>© 2025 Spaciaz Construction. All rights reserved.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollToTop">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- External Script -->
+    <script src="script.js"></script>
+</body>
+</html>
