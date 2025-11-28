@@ -156,3 +156,24 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+
+// Mobile Dropdown Toggle Logic
+const mobileDropdownToggles = document.querySelectorAll('.mobile-dropdown-toggle');
+
+mobileDropdownToggles.forEach(toggle => {
+    toggle.addEventListener('click', (e) => {
+        e.preventDefault(); // Prevent link from navigating
+        const container = toggle.parentElement;
+        
+        // Toggle the active class
+        container.classList.toggle('active');
+        
+        // Optional: Close other dropdowns if you have multiple
+        document.querySelectorAll('.mobile-dropdown-container').forEach(item => {
+            if (item !== container) {
+                item.classList.remove('active');
+            }
+        });
+    });
+});

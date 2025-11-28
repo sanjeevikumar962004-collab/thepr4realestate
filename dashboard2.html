@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard | Spaciaz Construction</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray">
+
+    <!-- HEADER -->
+   <!-- HEADER -->
+      <!-- HEADER (Same as Index) -->
+     <!-- HEADER -->
+    <header id="header">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-inner"></div>
+                </div>
+                <span>Stackly Realestate</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav">
+                <a href="./index2.html" >Home</a>
+                <a href="./project2.html">Projects</a>
+                <a href="./services2.html">Services</a>
+<a href="./about2.html">About</a>
+<a href="./dashboard2.html"class="active">Dashboard</a>
+                <a href="./contact2.html">Contact</a>
+            </nav>
+
+            <!-- Right Side Actions -->
+            <div class="header-actions">
+               
+                <button class="btn"><a href="./login.html">login</a></button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="mobile-menu">
+            <nav>
+                <a href="./index2.html">Home</a>
+                <a href="./about2.html">About</a>
+                <a href="./services2.html">Services</a>
+                <a href="./project2.html">Projects</a>
+                <a href="./contact2.html">Contact</a>
+                <button class="btn" style="width: 100%;"><a href="./login.html"></a>Login</button>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- DASHBOARD LAYOUT -->
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-wrapper" style="display: block;"> 
+                
+                <main class="dashboard-content">
+                    
+                    <div class="dash-header flex justify-between items-center">
+                        <div>
+                            <h2>Dashboard Overview</h2>
+                            <p>Welcome back, Dennis. Here's your portfolio performance.</p>
+                        </div>
+                        <div style="font-size: 0.9rem; color: #666;">
+                            Last updated: Today, 10:30 AM
+                        </div>
+                    </div>
+
+                    <!-- STATS BAR -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon yellow-bg"><i class="fa-solid fa-house"></i></div>
+                            <div class="stat-info">
+                                <h4>18</h4>
+                                <p>Active Listings</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon dark-bg"><i class="fa-solid fa-eye"></i></div>
+                            <div class="stat-info">
+                                <h4>4.2k</h4>
+                                <p>Total Views</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon yellow-bg"><i class="fa-solid fa-comment-dots"></i></div>
+                            <div class="stat-info">
+                                <h4>67</h4>
+                                <p>New Inquiries</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon dark-bg"><i class="fa-solid fa-handshake"></i></div>
+                            <div class="stat-info">
+                                <h4>12</h4>
+                                <p>Deals Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CHART SECTION -->
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <h3>Revenue Analytics</h3>
+                            <select class="chart-select">
+                                <option>2025</option>
+                                <option>2024</option>
+                            </select>
+                        </div>
+                        <div class="bar-chart-wrapper">
+                            <div class="bar-chart">
+                                <!-- Bars with distinct months -->
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 45%;"><div class="tooltip">$45k</div></div>
+                                    <span class="label">Jan</span>
+                                </div>
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 70%;"><div class="tooltip">$70k</div></div>
+                                    <span class="label">Feb</span>
+                                </div>
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 30%;"><div class="tooltip">$30k</div></div>
+                                    <span class="label">Mar</span>
+                                </div>
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 85%;"><div class="tooltip">$85k</div></div>
+                                    <span class="label">Apr</span>
+                                </div>
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 60%;"><div class="tooltip">$60k</div></div>
+                                    <span class="label">May</span>
+                                </div>
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 50%;"><div class="tooltip">$50k</div></div>
+                                    <span class="label">Jun</span>
+                                </div>
+                                <div class="bar-col">
+                                    <div class="bar" style="height: 75%;"><div class="tooltip">$75k</div></div>
+                                    <span class="label">Jul</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RECENT LISTINGS TABLE -->
+                    <div class="dash-table-container">
+                        <div class="table-header">
+                            <h3>Recent Listings</h3>
+                            <div style="display:flex; gap:10px;">
+                                <input type="text" placeholder="Search properties..." style="padding: 8px 15px; border:1px solid #ddd; border-radius: 8px;">
+                                <a href="#" class="view-all">View All</a>
+                            </div>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr>
+                                        <th>Property</th>
+                                        <th>Date Added</th>
+                                        <th>Price</th>
+                                        <th>Status</th>
+                                        <th>Views</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Greenview Apartments</h5>
+                                                    <span>Hollywood, FL</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Oct 24, 2025</td>
+                                        <td>$450,000</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>1,204</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Luxury Villa</h5>
+                                                    <span>Beverly Hills, CA</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Oct 18, 2025</td>
+                                        <td>$2,800,000</td>
+                                        <td><span class="status-badge pending">Pending</span></td>
+                                        <td>854</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Eco Home Complex</h5>
+                                                    <span>Portland, OR</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Oct 12, 2025</td>
+                                        <td>$850,000</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>542</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Modern Loft</h5>
+                                                    <span>New York, NY</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Oct 05, 2025</td>
+                                        <td>$1,200,000</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>2,100</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Seaside Condo</h5>
+                                                    <span>Miami, FL</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Sep 28, 2025</td>
+                                        <td>$620,000</td>
+                                        <td><span class="status-badge sold">Sold</span></td>
+                                        <td>1,850</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b91d?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Suburban Family Home</h5>
+                                                    <span>Austin, TX</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Sep 20, 2025</td>
+                                        <td>$350,000</td>
+                                        <td><span class="status-badge pending">Pending</span></td>
+                                        <td>420</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="property-cell">
+                                                <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=100&auto=format&fit=crop" alt="Prop">
+                                                <div>
+                                                    <h5>Mountain Retreat</h5>
+                                                    <span>Aspen, CO</span>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Sep 15, 2025</td>
+                                        <td>$3,100,000</td>
+                                        <td><span class="status-badge active">Active</span></td>
+                                        <td>980</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </main>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER (Same as Index) -->
+     <!-- MODERN FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Brand Widget -->
+                <div class="footer-brand">
+                    <a href="#" class="logo" style="color: #fff;">
+                        <div class="logo-icon">
+                            <div class="logo-inner"></div>
+                        </div>
+                        <span>Stackly Realestate</span>
+                    </a>
+                    <p>We are a top 25 builder and developer fully invested in our customers' success and improving the communities we serve. Building excellence since 1995.</p>
+                    
+                  <div class="footer-socials">
+    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-twitter"></i>
+    </a>
+
+    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+</div>
+                </div>
+
+                <!-- Services Widget -->
+                <div class="footer-widget">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="./rent2.html">Rent </a></li>
+                        <li><a href="./sell2.html">Sell </a></li>
+                        <li><a href="./project2.html">Our  projects </a></li>
+                        
+                    </ul>
+                </div>
+
+                <!-- Company Widget -->
+                <div class="footer-widget">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                            <a href="./index2.html" >Home</a>
+                <a href="./project2.html">Projects</a>
+                <a href="./services2.html">Services</a>
+<a href="./about2.html"class="active">About</a>
+<a href="./dashboard2.html">Dashboard</a>
+                <a href="./contact2.html">Contact</a>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Widget -->
+                <div class="footer-widget footer-newsletter">
+                    <h4>Subscribe</h4>
+                    <p style="color: #999; margin-bottom: 15px; font-size: 0.95rem;">Join our newsletter to stay updated on our latest projects and company news.</p>
+                    <form>
+                        <input type="email" placeholder="Enter your email">
+                        <button type="button" class="btn" style="width: 100%;">Subscribe Now</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>© 2025 Spaciaz Construction. All rights reserved.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+      <button id="scrollToTop">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>

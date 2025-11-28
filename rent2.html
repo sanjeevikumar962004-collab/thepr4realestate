@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent a Property | Spaciaz Construction</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <!-- HEADER -->
+    <!-- HEADER (Same as Index) -->
+     <!-- HEADER -->
+    <header id="header">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-inner"></div>
+                </div>
+                <span>Stackly Realestate</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav">
+                <a href="./index2.html" >Home</a>
+                <a href="./project2.html">Projects</a>
+                <a href="./services2.html">Services</a>
+<a href="./about2.html">About</a>
+<a href="./dashboard2.html">Dashboard</a>
+                <a href="./contact2.html">Contact</a>
+            </nav>
+
+            <!-- Right Side Actions -->
+            <div class="header-actions">
+               
+                <button class="btn"><a href="./login.html">login</a></button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="mobile-menu">
+            <nav>
+                <a href="./index2.html">Home</a>
+                <a href="./about2.html">About</a>
+                <a href="./services2.html">Services</a>
+                <a href="./project2.html">Projects</a>
+                <a href="./contact2.html">Contact</a>
+                <button class="btn" style="width: 100%;"><a href="./login.html"></a>Login</button>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="hero-bg">
+            <img src="habt.webp" alt="Rentals Hero">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Properties for Rent</h1>
+            <p class="hero-subtitle fade-in-up">Find your perfect temporary home in prime locations.</p>
+        </div>
+    </section>
+
+    <!-- RENT LAYOUT -->
+    <section class="projects-layout-section">
+        <div class="container">
+            <div class="projects-layout-wrapper">
+                
+                <!-- LEFT COLUMN: Listing Cards -->
+                <div class="projects-list-col">
+                    
+                    <!-- Rental 1 -->
+                    <div class="project-card fade-in-up">
+                        <img src="./h2.webp" alt="Apartment">
+                        <span class="project-badge" style="background: #fff;">Available</span>
+                        <div class="project-overlay">
+                            <div class="project-location"><i class="fa-solid fa-location-dot"></i> Manhattan, NY</div>
+                            <h3 class="project-title">Skyline Loft</h3>
+                            <p style="color: #fff; margin-top: 5px; font-weight: 700;">$3,500 / month</p>
+                        </div>
+                    </div>
+
+                    <!-- Rental 2 -->
+                    <div class="project-card fade-in-up">
+                        <img src="./h5.webp" alt="Studio">
+                        <span class="project-badge" style="background: #fff;">Available</span>
+                        <div class="project-overlay">
+                            <div class="project-location"><i class="fa-solid fa-location-dot"></i> Brooklyn, NY</div>
+                            <h3 class="project-title">Artist Studio</h3>
+                            <p style="color: #fff; margin-top: 5px; font-weight: 700;">$2,100 / month</p>
+                        </div>
+                    </div>
+
+                    <!-- Rental 3 -->
+                    <div class="project-card fade-in-up">
+                        <img src="./h3.webp" alt="Condo">
+                        <span class="project-badge" style="background: #fef9c3; color: #854d0e;">Pending</span>
+                        <div class="project-overlay">
+                            <div class="project-location"><i class="fa-solid fa-location-dot"></i> Miami, FL</div>
+                            <h3 class="project-title">Oceanview Condo</h3>
+                            <p style="color: #fff; margin-top: 5px; font-weight: 700;">$4,200 / month</p>
+                        </div>
+                    </div>
+
+                    <!-- Rental 4 -->
+                    <div class="project-card fade-in-up">
+                        <img src="./h4.webp" alt="Villa">
+                        <span class="project-badge" style="background: #fff;">Available</span>
+                        <div class="project-overlay">
+                            <div class="project-location"><i class="fa-solid fa-location-dot"></i> Austin, TX</div>
+                            <h3 class="project-title">Suburban Family Home</h3>
+                            <p style="color: #fff; margin-top: 5px; font-weight: 700;">$2,800 / month</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN: Rental Filters -->
+                <aside class="projects-sidebar-col">
+                    <div class="filter-widget-vertical">
+                        <h3>Filter Rentals</h3>
+                        
+                        <div class="vertical-form-group">
+                            <div class="select-wrapper">
+                                <select>
+                                    <option>Property Type</option>
+                                    <option>Apartment</option>
+                                    <option>House</option>
+                                    <option>Studio</option>
+                                    <option>Condo</option>
+                                </select>
+                            </div>
+                            
+                            <div class="select-wrapper">
+                                <select>
+                                    <option>Bedrooms</option>
+                                    <option>1 Bedroom</option>
+                                    <option>2 Bedrooms</option>
+                                    <option>3+ Bedrooms</option>
+                                </select>
+                            </div>
+                            
+                            <div class="select-wrapper">
+                                <select>
+                                    <option>Location</option>
+                                    <option>New York</option>
+                                    <option>Florida</option>
+                                    <option>Texas</option>
+                                </select>
+                            </div>
+                            
+                            <div class="select-wrapper">
+                                <select>
+                                    <option>Monthly Budget</option>
+                                    <option>$1,000 - $2,000</option>
+                                    <option>$2,000 - $3,500</option>
+                                    <option>$3,500+</option>
+                                </select>
+                            </div>
+
+                            <button class="btn" style="width: 100%; margin-top: 10px;">Find Rental</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+   <!-- MODERN FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Brand Widget -->
+                <div class="footer-brand">
+                    <a href="#" class="logo" style="color: #fff;">
+                        <div class="logo-icon">
+                            <div class="logo-inner"></div>
+                        </div>
+                        <span>Stackly Realestate</span>
+                    </a>
+                    <p>We are a top 25 builder and developer fully invested in our customers' success and improving the communities we serve. Building excellence since 1995.</p>
+                    
+                  <div class="footer-socials">
+    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-twitter"></i>
+    </a>
+
+    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+</div>
+                </div>
+
+                <!-- Services Widget -->
+                <div class="footer-widget">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="./rent2.html">Rent </a></li>
+                        <li><a href="./sell2.html">Sell </a></li>
+                        <li><a href="./project2.html">Our  projects </a></li>
+                        
+                    </ul>
+                </div>
+
+                <!-- Company Widget -->
+                <div class="footer-widget">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                            <a href="./index2.html" >Home</a>
+                <a href="./project2.html">Projects</a>
+                <a href="./services2.html">Services</a>
+<a href="./about2.html"class="active">About</a>
+<a href="./dashboard2.html">Dashboard</a>
+                <a href="./contact2.html">Contact</a>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Widget -->
+                <div class="footer-widget footer-newsletter">
+                    <h4>Subscribe</h4>
+                    <p style="color: #999; margin-bottom: 15px; font-size: 0.95rem;">Join our newsletter to stay updated on our latest projects and company news.</p>
+                    <form>
+                        <input type="email" placeholder="Enter your email">
+                        <button type="button" class="btn" style="width: 100%;">Subscribe Now</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>© 2025 Spaciaz Construction. All rights reserved.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+      <!-- SCROLL TO TOP -->
+    <button id="scrollToTop">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- External Script -->
+    <script src="script.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

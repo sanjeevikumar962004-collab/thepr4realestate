@@ -1968,3 +1968,107 @@ footer {
     /* Show Login button on Desktop */
     .header-actions .btn-outline { display: inline-block; }
 }
+
+
+
+
+/* --- DROPDOWN STYLES (DESKTOP) --- */
+.nav-item.dropdown {
+    position: relative;
+    display: inline-block;
+    height: 100%;
+}
+
+.desktop-nav .dropdown-menu {
+    position: absolute;
+    top: 100%; /* Position right below the link */
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background-color: #ffffff;
+    min-width: 220px;
+    box-shadow: var(--card-shadow);
+    border-radius: 12px;
+    padding: 15px 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1100;
+    border: 1px solid #f3f4f6;
+}
+
+/* Hover Effect to Show Menu */
+.nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+.desktop-nav .dropdown-menu a {
+    display: block;
+    padding: 10px 25px;
+    margin: 0; /* Override desktop nav margin */
+    color: var(--text-color);
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.desktop-nav .dropdown-menu a:hover {
+    background-color: #f9f9f9;
+    color: var(--brand-dark);
+    padding-left: 30px; /* Slide effect */
+}
+
+.dropdown-icon {
+    font-size: 0.7em;
+    margin-left: 5px;
+    transition: transform 0.3s;
+}
+
+.nav-item.dropdown:hover .dropdown-icon {
+    transform: rotate(180deg);
+}
+
+/* --- DROPDOWN STYLES (MOBILE) --- */
+.mobile-dropdown-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.mobile-dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.mobile-submenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+.mobile-submenu a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.mobile-submenu a:last-child {
+    border-bottom: none;
+}
+
+/* Class added via JS to open menu */
+.mobile-dropdown-container.active .mobile-submenu {
+    max-height: 300px; /* Arbitrary large height */
+    border: 1px solid #eee;
+}
+
+.mobile-dropdown-container.active .mobile-dropdown-toggle i {
+    transform: rotate(180deg);
+}
